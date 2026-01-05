@@ -13,15 +13,9 @@ const Navbar = () => {
                                 <span className="navbar-toggler-icon"></span>
                             </button>
                             <div className="collapse navbar-collapse" id="navbarNav">
-                                <ul class="navbar-nav">
+                                <ul className="navbar-nav">
                                     <li className="nav-item">
                                         <NavLink to="/" className="nav-link active" aria-current="page">Home</NavLink>
-                                    </li>
-                                    <li className="nav-item">
-                                        <a className="nav-link" href="#">About</a>
-                                    </li>
-                                    <li className="nav-item">
-                                        <a className="nav-link" href="#">Contact</a>
                                     </li>
 
                                 </ul>

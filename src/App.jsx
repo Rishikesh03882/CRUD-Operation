@@ -4,6 +4,8 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom"
 import AddEmp from './component/AddEmp'
 import ViewEmp from './component/ViewEmp'
 import ListEmp from './component/ListEmp'
+import EditEmp from './component/EditEmp'
+
 import './App.css';
 
 const listContext = createContext();
@@ -13,12 +15,14 @@ const App = () => {
   const [employeeList, setEmployeeList] = useState([]);
   return (
     <>
-      <listContext.Provider value={{employeeList,setEmployeeList}}>
+      <listContext.Provider value={{ employeeList, setEmployeeList }}>
         <Router>
           <Navbar />
           <Routes>
             <Route path='/' element={<ListEmp />}></Route>
             <Route path='/add' element={<AddEmp />}></Route>
+            <Route path="/view/:index" element={<ViewEmp />} />
+            <Route path="/edit/:index" element={<EditEmp />} />
           </Routes>
         </Router>
 
@@ -28,6 +32,6 @@ const App = () => {
   )
 }
 
-export {listContext}
+export { listContext }
 
 export default App
